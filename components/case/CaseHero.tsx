@@ -39,7 +39,7 @@ export function CaseHero({ project }: { project: Project }) {
           initial={reduce ? false : { opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: EASE }}
-          className="flex items-center gap-4"
+          className="flex flex-wrap items-center gap-4"
         >
           <Link
             href="/#work"
@@ -48,6 +48,21 @@ export function CaseHero({ project }: { project: Project }) {
           >
             <span aria-hidden>←</span> Back to work
           </Link>
+          <a
+            href={project.url}
+            target="_blank"
+            rel="noreferrer noopener"
+            data-cursor="hover"
+            className="group inline-flex items-center gap-2 rounded-full border border-line px-4 py-2 text-sm text-paper transition-colors duration-200 hover:border-transparent"
+            style={{ color: project.color, borderColor: `${project.color}40` }}
+          >
+            <span className="relative flex h-1.5 w-1.5">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full opacity-60" style={{ background: project.color }} />
+              <span className="relative inline-flex h-1.5 w-1.5 rounded-full" style={{ background: project.color }} />
+            </span>
+            {project.visitLabel}
+            <span aria-hidden className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+          </a>
           <span className="hidden text-sm text-mist sm:inline">
             Case Study {project.index} of 03
           </span>

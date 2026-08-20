@@ -6,6 +6,7 @@ import { projects, type Project } from "@/data/projects";
 import { CaseHero } from "@/components/case/CaseHero";
 import { Chapter } from "@/components/case/Chapter";
 import { ChapterNav } from "@/components/case/ChapterNav";
+import { LivePreview } from "@/components/case/LivePreview";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -41,7 +42,7 @@ export function CaseStudy({ project }: { project: Project }) {
   return (
     <>
       <CaseHero project={project} />
-
+      <LivePreview project={project} />
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-[220px_1fr] lg:gap-16">
           <ChapterNav project={project} />

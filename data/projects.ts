@@ -37,6 +37,8 @@ export type Project = {
   title: string;
   productKind: string;
   tagline: string;
+  url: string;
+  visitLabel: string;
   color: string;
   softColor: string;
   gradient: string;
@@ -62,6 +64,8 @@ export const projects: Project[] = [
     productKind: "Collaborative Invoicing Platform",
     tagline:
       "Turning invoice PDFs into a negotiation-first deal room for Nigerian SMEs — the middle of the B2B deal nobody owned.",
+    url: "https://www.sabiquot.com/",
+    visitLabel: "Visit SabiQuot",
     color: "#D6FF3F",
     softColor: "rgba(214,255,63,0.08)",
     gradient: "from-[#D6FF3F]/30 via-[#D6FF3F]/5 to-transparent",
@@ -245,6 +249,8 @@ export const projects: Project[] = [
     productKind: "Construction ERP — Double-Entry Ledger",
     tagline:
       "A 7-module construction ERP where every naira flows through a double-entry ledger that refuses to be out of balance — one auditable source of truth for Nigeria's largest build workflows.",
+    url: "https://build-os-delta.vercel.app/",
+    visitLabel: "Visit BuildOS",
     color: "#C4B5FD",
     softColor: "rgba(196,181,253,0.08)",
     gradient: "from-[#C4B5FD]/25 via-[#C4B5FD]/5 to-transparent",
@@ -423,6 +429,8 @@ export const projects: Project[] = [
     productKind: "Multi-Channel Reminder PWA",
     tagline:
       "A reminder product that treats follow-through as the KPI — right channel, right time, in the user's own local day.",
+    url: "https://www.wdutt.com/",
+    visitLabel: "Visit WDUTT",
     color: "#FF5C38",
     softColor: "rgba(255,92,56,0.08)",
     gradient: "from-[#FF5C38]/25 via-[#FF5C38]/5 to-transparent",
